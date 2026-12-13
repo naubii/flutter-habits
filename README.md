@@ -1,10 +1,10 @@
 # Návyky (flutter-habits)
 
-[![CI a nasazení](https://github.com/neubauerlukas207-cell/flutter-habits/actions/workflows/ci.yml/badge.svg)](https://github.com/neubauerlukas207-cell/flutter-habits/actions/workflows/ci.yml)
+[![CI a nasazení](https://github.com/naubii/flutter-habits/actions/workflows/ci.yml/badge.svg)](https://github.com/naubii/flutter-habits/actions/workflows/ci.yml)
 
 Aplikace na sledování návyků ve Flutteru – návyky **denně** nebo **X× týdně**, **série** (streaks), **heatmapa kalendáře** a **statistiky**. Běží jako Flutter Web na GitHub Pages, data zůstávají v prohlížeči.
 
-**Živé demo: https://neubauerlukas207-cell.github.io/flutter-habits/** (při prvním spuštění se ukážou vzorové návyky s historií, dají se smazat)
+**Živé demo: https://naubii.github.io/flutter-habits/** (při prvním spuštění se ukážou vzorové návyky s historií, dají se smazat)
 
 | Dnes | Detail návyku | Statistiky (tmavý motiv) |
 |---|---|---|
